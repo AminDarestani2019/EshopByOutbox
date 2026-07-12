@@ -1,0 +1,18 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: yarp-ingress
+  namespace: eshop
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: eshop.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: yarp
+                port:
+                  number: 80

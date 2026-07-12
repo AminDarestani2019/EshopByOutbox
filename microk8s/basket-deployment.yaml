@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: basket
+  namespace: eshop
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: basket
+  template:
+    metadata:
+      labels:
+        app: basket
+    spec:
+      containers:
+        - name: basket
+          image: localhost:32000/basket:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ASPNETCORE_URLS
+              value: "http://+:8080"
+
+            - name: ConnectionStrings__BasketDb
+              value: "Host=postgres;Port=5432;Database=basketdb;Username=postgres;Password=postgres123"
+
+            - name: ConnectionStrings__cache
+              value: "redis:6379,password=redis123"
+
+            - name: ConnectionStrings__rabbitmq
+              value: "rabbitmq://guest:guest@rabbitmq"
+
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 10
+            periodSeconds: 10
+
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 20
+            periodSeconds: 20

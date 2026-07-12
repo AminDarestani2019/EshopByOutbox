@@ -4,4 +4,6 @@
   <Project Path="Ordering/Ordering.csproj" />
   <Project Path="ServiceDefaults/ServiceDefaults.csproj" />
   <Project Path="Shared.Messaging/Shared.Messaging.csproj" />
+  <Project Path="WebApp/WebApp.csproj" Id="692ac21d-919d-4b2f-aa04-42fbdf9a6eb4" />
+  <Project Path="YarpApiGateway/YarpApiGateway.csproj" Id="c11bd8ce-b565-4141-90b8-042bda39281c" />
 </Solution>

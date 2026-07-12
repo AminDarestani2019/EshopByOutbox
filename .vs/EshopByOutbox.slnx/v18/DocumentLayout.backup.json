@@ -1,12 +1,58 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\myProjects\\Microservices\\EshopByOutbox\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{692AC21D-919D-4B2F-AA04-42FBDF9A6EB4}|WebApp\\WebApp.csproj|d:\\myprojects\\microservices\\eshopbyoutbox\\webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{692AC21D-919D-4B2F-AA04-42FBDF9A6EB4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11BD8CE-B565-4141-90B8-042BDA39281C}|YarpApiGateway\\YarpApiGateway.csproj|d:\\myprojects\\microservices\\eshopbyoutbox\\yarpapigateway\\yarpapigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C11BD8CE-B565-4141-90B8-042BDA39281C}|YarpApiGateway\\YarpApiGateway.csproj|solutionrelative:yarpapigateway\\yarpapigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApp",
+              "DocumentMoniker": "D:\\myProjects\\Microservices\\EshopByOutbox\\WebApp\\WebApp.csproj",
+              "RelativeDocumentMoniker": "WebApp\\WebApp.csproj",
+              "ToolTip": "D:\\myProjects\\Microservices\\EshopByOutbox\\WebApp\\WebApp.csproj",
+              "RelativeToolTip": "WebApp\\WebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-12T07:47:17.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "YarpApiGateway",
+              "DocumentMoniker": "D:\\myProjects\\Microservices\\EshopByOutbox\\YarpApiGateway\\YarpApiGateway.csproj",
+              "RelativeDocumentMoniker": "YarpApiGateway\\YarpApiGateway.csproj",
+              "ToolTip": "D:\\myProjects\\Microservices\\EshopByOutbox\\YarpApiGateway\\YarpApiGateway.csproj",
+              "RelativeToolTip": "YarpApiGateway\\YarpApiGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-12T07:47:15.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
